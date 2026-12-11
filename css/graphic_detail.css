@@ -1,0 +1,632 @@
+@charset "utf-8";
+
+html {
+	font-size: 62.5%;
+}
+
+body {
+	font-family:"游ゴシック", "Yu Gothic", "游ゴシック体", "YuGothic", "Meiryo UI", "メイリオ", Meiryo, "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro" ,sans-serif;
+	color: #473B3B;
+	text-align: center;
+	background-color: #B7C9C7;
+	cursor: url("../images/cursor.png") 0 0, auto;
+	margin: 0;
+}
+
+.clearfix::after {
+	content: "";
+	display: block;
+	clear: both;
+}
+
+#wrapper {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* ----------- Googleフォント ----------- */
+
+.libre-caslon-text-bold {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #E0562A;
+}
+
+.courier-prime-regular {
+  font-family: "Courier Prime", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cormorant-garamond {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.libre-baskerville {
+  font-family: "Libre Baskerville", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* ----------- メニュー ----------- */
+header nav {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: #473B3B;
+	width: 100%;
+	height: 60px;
+	font-size: 2rem;
+	padding: 0;
+	margin: 0;
+	z-index: 100;
+}
+
+header nav .site-logo {
+	position: static;
+	left: auto;
+	top: auto;
+	transform: none;
+	font-family: "Libre Caslon Text", serif;
+	font-weight: 700;
+	color: #E0562A;
+	text-decoration: none;
+	margin: 0 45px;
+}
+
+header nav .rpMenu {
+	display: flex;
+	align-items: center;
+	height: 100%;
+}
+
+header nav ul {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+header nav ul li {
+	margin: 0 45px;
+}
+
+header nav ul li:first-child {
+	margin: 0 45px;
+}
+
+header nav ul li a {
+	font-family: "Courier Prime", monospace;
+	text-decoration: none;
+	color: #B7C9C7;
+}
+
+/* PCなど通常時は2本線ボタンを非表示 */
+.toggle {
+	display: none;
+}
+
+/* ----------- 作品紹介 ----------- */
+
+.category {
+	display: inline-block;
+	margin: 30px 0 30px -600px
+}
+
+a.category {
+	font-family: "Libre Baskerville", serif;
+	color: #E0562A;
+	text-decoration: none;
+	font-size: 2.2rem;
+}
+
+.work-title {
+    font-size: 3rem;
+    display: table;
+    margin: 0 auto;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 3px;
+}
+
+.work-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1.5px;
+    background-color: #EF6B32;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: underline 0.8s ease forwards;
+}
+
+@keyframes underline {
+    to {
+        transform: scaleX(1);
+    }
+}
+
+.gallery {
+	width: 80%;
+	max-width: 1000px;
+	margin: 0 auto;
+}
+
+.main {
+	position: relative;
+	width: 100%;
+	height: 600px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 0 80px;
+	box-sizing: border-box;
+}
+
+.main-image {
+    max-width: 100%;
+    max-height: 550px;
+    object-fit: contain;
+	background: none;
+	cursor: pointer;
+	border: 10px solid #EFEDDF;
+	box-sizing: border-box;
+}
+/*------------- 矢印 ----------------*/
+
+.left-button,
+.right-button {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	background: none;
+	border: none;
+	padding: 0;
+	cursor: pointer;
+	z-index: 2;
+}
+
+.left-button {
+    left: 16px;
+}
+
+.right-button {
+    right: 16px;
+}
+
+/*------------------ サムネ ------------------*/
+
+.thumbnails {
+	display: flex;
+	justify-content: center;
+	gap: 15px;
+	margin-top: 25px;
+}
+
+.thumbnails img {
+	width: 100px;
+	height: 100px;
+	object-fit: cover;
+	cursor: pointer;
+	border: 5px solid #EFEDDF;
+
+	opacity: 0.8;
+	
+}
+
+/*---------------- 作品説明 --------------------*/
+
+dt {
+    font-family: "Libre Baskerville", serif;
+    font-size: 1.8rem;
+    margin-top: 50px;
+    margin-bottom: 20px;
+	color: #E0562A;
+}
+
+dd {
+	font-size: 1.5rem;
+	line-height: 1.8;
+}
+
+dd:last-child {
+    margin-bottom: 200px;
+	line-height: 1.8;
+}
+
+/* -----------top・footer----------- */
+
+.top {
+	position: fixed;
+    right: 30px;
+    bottom: 30px;
+    z-index: 100;
+	transition: transform 1s ease;
+}
+
+.top:hover {
+    transform: rotate(360deg);
+}
+
+footer {
+    background-color: #473B3B;
+    padding: 40px 0 20px ;	
+    margin-bottom: 0;
+}
+
+footer .logo {
+    font-family: "Libre Caslon Text", serif;
+    font-size: 3.5rem;
+    color: #E0562A;
+    margin: 10px 0 60px;
+}
+
+footer .logo a {
+    text-decoration: none;
+}
+
+footer nav ul {
+	font-family: "Courier Prime", monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+footer nav ul li {
+	margin: 0 50px;
+	font-size: 2rem;
+	margin-bottom: 40px;
+}
+
+footer nav ul li a {
+    text-decoration: none;
+    color: #B7C9C7;
+}
+
+footer small {
+    display: block;
+    color: #E0562A;
+    font-size: 1.2rem;
+    margin-top: 30px;
+	margin-bottom: 0;
+}
+
+/* ----------- 装飾 ----------- */
+
+.page-decoration {
+    position: relative;
+}
+
+.hana {
+    position: absolute;
+    bottom: 0;
+    left: 140px;
+}
+
+.tanuki {
+    position: absolute;
+    bottom: 0;
+    right: 140px;
+}
+
+/* ----------- 切り替えアニメーション ----------- */
+
+@keyframes fadeInSimple {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ページ内の要素を同時にふわっと表示 */
+header nav,
+.category,
+.work-title,
+.main-image,
+.left-button,
+.right-button,
+.thumbnails,
+dt,
+dd,
+.top,
+.page-decoration img {
+    animation: fadeInSimple 0.8s ease-out both;
+}
+
+/* 動きを抑える設定 */
+@media (prefers-reduced-motion: reduce) {
+    header nav,
+    .category,
+    .work-title,
+    .main-image,
+    .left-button,
+    .right-button,
+    .thumbnails,
+    dt,
+    dd,
+    .top,
+    .page-decoration img {
+        animation: none;
+        opacity: 1;
+    }
+}
+
+/*------------- ズーム ----------------*/
+.zoom-area {
+    position: relative;
+    overflow: hidden;
+    cursor: crosshair;
+}
+
+.zoom-lens {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 2px solid #EFEDDF;
+    background-repeat: no-repeat;
+    pointer-events: none;
+    display: none;
+    z-index: 5;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+}
+
+.zoom-area:hover .zoom-lens {
+    display: block;
+}
+
+/* ----------- レスポンシブ対応 ----------- */
+@media screen and (max-width: 768px) {
+	html,
+	body {
+		max-width: 100%;
+		overflow-x: clip;
+	}
+
+	#wrapper {
+		max-width: 100%;
+		overflow-x: clip;
+	}
+
+	header nav {
+		position: relative;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		height: 60px;
+		padding: 0 18px;
+		box-sizing: border-box;
+		font-size: 1.4rem;
+		z-index: 100;
+	}
+
+	header nav .site-logo {
+		position: static;
+		left: auto;
+		top: auto;
+		transform: none;
+		margin: 0;
+		padding: 0;
+		font-size: 2.2rem;
+		line-height: 1;
+		text-decoration: none;
+	}
+
+	.toggle {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		gap: 7px;
+		width: 40px;
+		height: 40px;
+		padding: 0;
+		background: none;
+		border: none;
+		cursor: pointer;
+		z-index: 120;
+	}
+
+	.toggle span {
+		display: block;
+		width: 26px;
+		height: 2px;
+		background-color: #EFEDDF;
+		transition: transform 0.3s ease, opacity 0.3s ease;
+	}
+
+	.toggle.active span:nth-child(1) {
+		transform: translateY(4.5px) rotate(45deg);
+	}
+
+	.toggle.active span:nth-child(2) {
+		transform: translateY(-4.5px) rotate(-45deg);
+	}
+
+	header nav .rpMenu {
+		display: none;
+		position: fixed;
+		top: 60px;
+		left: 0;
+		width: 100%;
+		height: auto;
+		background-color: #473B3B;
+		border-top: 1px solid rgba(239, 237, 223, 0.2);
+		padding: 24px 0;
+		box-sizing: border-box;
+		z-index: 110;
+	}
+
+	header nav .rpMenu.active {
+		display: block;
+	}
+
+	header nav .rpMenu ul {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 18px;
+		width: 100%;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	header nav .rpMenu ul li,
+	header nav .rpMenu ul li:first-child {
+		margin: 0;
+	}
+
+	header nav .rpMenu ul li a {
+		font-family: "Courier Prime", monospace;
+		font-size: 1.8rem;
+		text-decoration: none;
+		color: #B7C9C7;
+	}
+
+	/* カテゴリ・作品タイトル */
+	.category,
+	a.category {
+		display: block;
+		margin: 24px 16px 16px;
+		font-size: 1.6rem;
+		text-align: center;
+	}
+
+	.work-title {
+		font-size: 2.0rem;
+		line-height: 1.4;
+		padding: 0 16px;
+		box-sizing: border-box;
+	}
+
+	/* メイン画像・矢印・サムネイル */
+	.gallery {
+		width: 100%;
+		max-width: 100%;
+		padding: 0 12px;
+		box-sizing: border-box;
+	}
+
+	.main {
+		height: 320px;
+		padding: 0 44px;
+	}
+
+	.main-image {
+		max-height: 290px;
+		border-width: 6px;
+	}
+
+	.left-button,
+	.right-button {
+		width: 32px;
+		height: 32px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.left-button {
+		left: 6px;
+	}
+
+	.right-button {
+		right: 6px;
+	}
+
+	.left-button img,
+	.right-button img {
+		width: 18px;
+		height: auto;
+	}
+
+	.thumbnails {
+		flex-wrap: wrap;
+		gap: 10px;
+		margin-top: 18px;
+		padding: 0 8px;
+	}
+
+	.thumbnails img {
+		width: 68px;
+		height: 68px;
+		border-width: 3px;
+	}
+
+	/* 作品説明 */
+	dt {
+		font-size: 1.6rem;
+		margin-top: 32px;
+		margin-bottom: 10px;
+	}
+
+	dd {
+		font-size: 1.4rem;
+		line-height: 1.75;
+		margin: 0;
+		padding: 0 20px;
+		text-align: justify;
+		box-sizing: border-box;
+	}
+
+	dd:last-child {
+		margin-bottom: 120px;
+	}
+
+	/* 装飾 */
+	.hana {
+		left: 16px;
+		width: 85px;
+		height: auto;
+	}
+
+	.tanuki {
+		right: 16px;
+		width: 85px;
+		height: auto;
+	}
+
+	/* TOPボタン */
+	.top {
+		right: 16px;
+		bottom: 16px;
+	}
+
+	.top img {
+		width: 44px;
+		height: auto;
+	}
+
+	/* フッター */
+	footer .logo {
+		font-size: 2.6rem;
+		margin-bottom: 28px;
+	}
+
+	footer nav ul {
+		flex-wrap: wrap;
+		gap: 10px 20px;
+		padding: 0 16px;
+	}
+
+	footer nav ul li {
+		margin: 0;
+		font-size: 1.5rem;
+	}
+}

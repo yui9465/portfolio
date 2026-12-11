@@ -1,0 +1,666 @@
+@charset "utf-8";
+
+html {
+	font-size: 62.5%;
+}
+
+body {
+	font-family:"游ゴシック", "Yu Gothic", "游ゴシック体", "YuGothic", "Meiryo UI", "メイリオ", Meiryo, "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro" ,sans-serif;
+	color: #473B3B;
+	text-align: center;
+	background-color: #B7C9C7;
+	cursor: url("../images/cursor.png") 0 0, auto;
+	margin: 0;
+}
+
+.clearfix::after {
+	content: "";
+	display: block;
+	clear: both;
+}
+
+/* ----------- Googleフォント ----------- */
+
+.libre-caslon-text-bold {
+	font-family: "Libre Caslon Text", serif;
+	font-weight: 700;
+	font-style: normal;
+	color: #E0562A;
+}
+
+.courier-prime-regular {
+	font-family: "Courier Prime", monospace;
+	font-weight: 400;
+	font-style: normal;
+}
+
+/* ----------- メニュー ----------- */
+header nav {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: #473B3B;
+	width: 100%;
+	height: 60px;
+	font-size: 2rem;
+	padding: 0;
+	margin: 0;
+	z-index: 100;
+}
+
+header nav .site-logo {
+	position: static;
+	transform: none;
+	font-family: "Libre Caslon Text", serif;
+	font-weight: 700;
+	color: #E0562A;
+	text-decoration: none;
+	margin: 0 45px;
+}
+
+header nav .rpMenu {
+	display: block;
+}
+
+header nav ul {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+header nav ul li {
+	margin: 0 45px;
+}
+
+header nav ul li a {
+	font-family: "Courier Prime", monospace;
+	text-decoration: none;
+	color: #B7C9C7;
+}
+
+/* PCなど通常時は2本線ボタンを非表示 */
+.toggle {
+	display: none;
+}
+
+/* ----------- タイトル ----------- */
+.title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 14rem;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1;
+    margin-top: 70px;
+	color: #E0562A;
+	text-shadow: 2px 2px 0px #473B3B;
+}
+
+.sub-title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 7rem;
+    font-weight: 500;
+    font-style: italic;
+	margin-bottom: 40px;
+}
+
+.sub-title span {
+    font-size: 6rem;
+}
+
+/* -----------slider----------- */
+
+/* スライダー全体 */
+#slider {
+    width: 100%;
+    background-color: #473B3B;
+    padding: 50px 0;
+    margin-top: 40px;
+}
+
+/* 画像の表示枠 */
+.slider-inner {
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* SELECTED WORKS */
+.selected {
+    position: absolute;
+    top: 40%;
+    left: 8%;
+    transform: translateY(-50%);
+    color: #EFEDDF;
+    font-size: 4.7rem;
+    font-family: "Cormorant Garamond", serif;
+	font-weight: 400;
+    z-index: 10;
+	text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* 画像全体 */
+.slider-track {
+    animation: slide-move 20s infinite;
+}
+
+/* 画像 */
+.slider-track img {
+    display: block;
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+/* アニメーション */
+@keyframes slide-move {
+	0%, 16% {
+		transform: translateY(0);
+	}
+	20%, 36% {
+		transform: translateY(-600px);
+	}
+	40%, 56% {
+		transform: translateY(-1200px);
+	}
+	60%, 76% {
+		transform: translateY(-1800px);
+	}
+	80%, 100% {
+		transform: translateY(-2400px);
+	}
+}
+
+/* ----------- 説明文 ----------- */
+
+.design-title{
+	font-family: "Cormorant Garamond", serif;
+    font-size: 6rem;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1;
+    margin-top: 40px;
+	color: #473B3B;
+}
+
+h2 {
+	margin-top: 70px;
+	font-size: 2.5rem;
+}
+
+p {
+	margin-top: 20px;
+	margin-bottom: 200px;
+	font-size: 1.5rem;
+	line-height: 1.5;
+}
+
+/* -----------top・footer----------- */
+
+.top {
+	position: fixed;
+    right: 30px;
+    bottom: 30px;
+    z-index: 100;
+	transition: transform 1s ease;
+}
+
+.top:hover {
+    transform: rotate(360deg);
+}
+
+footer {
+    background-color: #473B3B;
+    padding: 40px 0 20px ;	
+    margin-bottom: 0;
+}
+
+footer .logo {
+    font-family: "Libre Caslon Text", serif;
+    font-size: 3.5rem;
+    color: #E0562A;
+    margin: 10px 0 60px;
+}
+
+footer .logo a {
+    text-decoration: none;
+	color: #E0562A;
+}
+
+footer nav ul {
+	font-family: "Courier Prime", monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+footer nav ul li {
+	margin: 0 50px;
+	font-size: 2rem;
+	margin-bottom: 40px;
+}
+
+footer nav ul li a {
+    text-decoration: none;
+    color: #B7C9C7;
+}
+
+footer small {
+    display: block;
+    color: #E0562A;
+    font-size: 1.2rem;
+    margin-top: 30px;
+	margin-bottom: 0;
+}
+
+/* ----------- 装飾 ----------- */
+
+.page-decoration {
+    position: relative;
+}
+
+.hana {
+    position: absolute;
+    bottom: 0;
+    left: 140px;
+}
+
+.tanuki {
+    position: absolute;
+    bottom: 0;
+    right: 170px;
+}
+
+
+/* ----------- TOPオープニング画面 ----------- */
+.opening {
+	position: fixed;
+	inset: 0;
+	background-color: #473B3B;
+	border-bottom: 30px solid #E0562A;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	padding-top: 150px;
+	z-index: 9999;
+	pointer-events: none;
+	animation: openingSlideUp 0.9s cubic-bezier(0.77, 0, 0.175, 1) 1.3s forwards;
+}
+
+.opening-logo {
+	font-family: "Libre Caslon Text", serif;
+	font-size: 9rem;
+	font-weight: 700;
+	font-style: normal;
+	color: #E0562A;
+	margin: 0;
+	animation: logoPop 0.7s ease-out 0.15s both;
+}
+
+.opening-sub {
+	font-family: "Courier Prime", monospace;
+	font-size: 4rem;
+	letter-spacing: 0.2em;
+	color: #B7C9C7;
+	margin-top: 10px;
+	animation: logoPop 0.7s ease-out 0.35s both;
+}
+
+@keyframes logoPop {
+	from {
+		opacity: 0;
+		transform: translateY(14px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes openingSlideUp {
+	0% {
+		transform: translateY(0);
+	}
+	100% {
+		transform: translateY(-100%);
+		visibility: hidden;
+	}
+}
+
+
+/* ----------- 上からサッと出てくるシンプルアニメーション ----------- */
+@keyframes slideDownSimple {
+	from {
+		opacity: 0;
+		transform: translateY(-20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+header nav {
+	animation: slideDownSimple 0.65s ease-out 1.4s both;
+}
+
+.title {
+	animation: slideDownSimple 0.75s ease-out 1.5s both;
+}
+
+.sub-title {
+	animation: slideDownSimple 0.75s ease-out 1.6s both;
+}
+
+#slider {
+	animation: slideDownSimple 0.8s ease-out 1.7s both;
+}
+
+.design-title,
+h2,
+p {
+	animation: slideDownSimple 0.75s ease-out 1.8s both;
+}
+
+.page-decoration img {
+	animation: slideDownSimple 0.8s ease-out 1.88s both;
+}
+
+/* ----------- 「視差効果を減らす」設定の人向け ----------- */
+@media (prefers-reduced-motion: reduce) {
+	header nav,
+	.title,
+	.sub-title,
+	#slider,
+	.design-title,
+	h2,
+	p,
+	.page-decoration img {
+		animation: none;
+		opacity: 1;
+		transform: none;
+	}
+}
+
+/* ----------- レスポンシブ対応（768px以下） ----------- */
+@media screen and (max-width: 768px) {
+	html,
+	body {
+		max-width: 100%;
+		overflow-x: clip;
+	}
+
+	#wrapper {
+		max-width: 100%;
+		overflow-x: clip;
+	}
+
+	/* オープニングロゴ・サブ */
+	.opening {
+		padding-top: 80px;
+		border-bottom-width: 16px;
+		box-sizing: border-box;
+	}
+
+	.opening-logo {
+		font-size: 4.8rem;
+	}
+
+	.opening-sub {
+		font-size: 2rem;
+		letter-spacing: 0.12em;
+	}
+
+	/* ヘッダー（左：Y.Archive / 右：2本線ボタン） */
+	header nav {
+		position: relative;
+		justify-content: space-between;
+		height: 60px;
+		padding: 0 18px;
+		box-sizing: border-box;
+		font-size: 1.4rem;
+	}
+
+	header nav .site-logo {
+		position: static;
+		left: auto;
+		transform: none;
+		font-size: 2.2rem;
+		line-height: 1;
+		margin: 0;
+	}
+
+	/* 2本線ボタン（右側） */
+	.toggle {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		gap: 7px;
+		width: 40px;
+		height: 40px;
+		padding: 0;
+		background: none;
+		border: none;
+		cursor: pointer;
+		z-index: 200;
+	}
+
+	.toggle span {
+		display: block;
+		width: 26px;
+		height: 2px;
+		background-color: #EFEDDF;
+		transition: transform 0.3s ease, opacity 0.3s ease;
+	}
+
+	/* .active になったら2本線を「×」に変形 */
+	.toggle.active span:nth-child(1) {
+		transform: translateY(4.5px) rotate(45deg);
+	}
+
+	.toggle.active span:nth-child(2) {
+		transform: translateY(-4.5px) rotate(-45deg);
+	}
+
+	/* メニュー本体（最初は閉じておく） */
+header nav .rpMenu {
+    display: none;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: #473B3B;
+    border-top: 1px solid rgba(239, 237, 223, 0.2);
+    padding: 20px 0;
+    z-index: 150;
+}
+
+header nav .rpMenu.active {
+    display: block;
+}
+
+	.rpMenu ul {
+		flex-direction: column;
+		align-items: center;
+		gap: 18px;
+		height: auto;
+	}
+
+	.rpMenu ul li,
+	.rpMenu ul li:first-child {
+		margin: 0;
+	}
+
+	.rpMenu ul li a {
+		font-size: 1.8rem;
+	}
+
+	/* メインタイトル・サブタイトル */
+	.title {
+		font-size: 4.8rem;
+		line-height: 1.05;
+		margin-top: 36px;
+		padding: 0 12px;
+		box-sizing: border-box;
+		word-break: break-word;
+	}
+
+	.sub-title {
+		font-size: 3rem;
+		margin-bottom: 24px;
+		padding: 0 12px;
+		box-sizing: border-box;
+	}
+
+	.sub-title span {
+		font-size: 2.5rem;
+	}
+
+	/* スライダー */
+	#slider {
+		padding: 20px 0;
+		margin-top: 20px;
+		position: relative;
+	}
+
+	.slider-inner {
+		width: 100%;
+		height: 280px;
+		overflow: hidden;
+		position: relative;
+		line-height: 0;
+	}
+
+	.slider-track {
+		height: auto;
+		margin: 0;
+		padding: 0;
+		line-height: 0;
+		font-size: 0;
+		animation: slide-move-sp 20s infinite;
+	}
+
+	.slider-track img {
+		display: block;
+		width: 100%;
+		height: 280px;
+		margin: 0;
+		padding: 0;
+		border: 0;
+		vertical-align: bottom;
+		object-fit: cover;
+	}
+
+	.selected {
+		position: absolute;
+		top: auto;
+		bottom: 22px;
+		left: 0;
+		right: 0;
+		transform: none;
+		width: 100%;
+		margin: 0 auto;
+		padding: 0 12px;
+		box-sizing: border-box;
+		font-size: 2.2rem;
+		line-height: 1.2;
+		text-align: center;
+		white-space: nowrap;
+	}
+
+	@keyframes slide-move-sp {
+		0%, 16% {
+			transform: translateY(0);
+		}
+		20%, 36% {
+			transform: translateY(-280px);
+		}
+		40%, 56% {
+			transform: translateY(-560px);
+		}
+		60%, 76% {
+			transform: translateY(-840px);
+		}
+		80%, 100% {
+			transform: translateY(-1120px);
+		}
+	}
+
+	/* 見出し・本文 */
+	.design-title {
+		font-size: 3rem;
+		line-height: 1.15;
+		padding: 0 12px;
+		box-sizing: border-box;
+	}
+
+	h2 {
+		margin-top: 45px;
+		font-size: 2rem;
+	}
+
+	p {
+		margin-top: 20px;
+		margin-bottom: 120px;
+		padding: 0 16px;
+		font-size: 1.4rem;
+		line-height: 1.6;
+		box-sizing: border-box;
+	}
+
+	/* 装飾（.hana / .tanuki） */
+	.page-decoration {
+		padding-top: 80px;
+	}
+
+.hana {
+    left: 16px;
+    width: 85px;
+    height: auto;
+}
+
+.tanuki {
+    right: 16px;
+    width: 85px;
+    height: auto;
+}
+
+	/* トップへ戻るボタン */
+	.top {
+		right: 16px;
+		bottom: 16px;
+	}
+
+	.top img {
+		width: 60px;
+		height: auto;
+	}
+
+	/* フッター */
+	footer .logo {
+		font-size: 2.6rem;
+		margin-bottom: 28px;
+	}
+
+	footer nav ul {
+		flex-wrap: wrap;
+		gap: 10px 20px;
+		padding: 0 16px;
+	}
+
+	footer nav ul li {
+		margin: 0;
+		font-size: 1.5rem;
+	}
+}

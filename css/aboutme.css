@@ -1,0 +1,541 @@
+@charset "utf-8";
+
+html {
+	font-size: 62.5%;
+}
+
+body {
+	font-family:"游ゴシック", "Yu Gothic", "游ゴシック体", "YuGothic", "Meiryo UI", "メイリオ", Meiryo, "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro" ,sans-serif;
+	color: #473B3B;
+	text-align: center;
+	background-color: #B7C9C7;
+	cursor: url("../images/cursor.png") 0 0, auto;
+	margin: 0;
+}
+
+.clearfix::after {
+	content: "";
+	display: block;
+	clear: both;
+}
+
+#wrapper {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.libre-caslon-text-bold {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #E0562A;
+}
+
+.courier-prime-regular {
+  font-family: "Courier Prime", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cormorant-garamond {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* ----------- メニュー ----------- */
+header nav {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: #473B3B;
+	width: 100%;
+	height: 60px;
+	font-size: 2rem;
+	z-index: 100;
+}
+
+header nav .site-logo {
+	position: static;
+	transform: none;
+	font-family: "Libre Caslon Text", serif;
+	font-weight: 700;
+	font-style: normal;
+	color: #E0562A;
+	text-decoration: none;
+	margin: 0 70px 0 0;
+}
+
+header nav .rpMenu {
+	display: flex;
+	align-items: center;
+	height: 100%;
+}
+
+header nav ul {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+header nav ul li {
+	margin: 0 40px;
+}
+
+header nav ul li:first-child {
+	margin: 0 40px;
+}
+
+header nav ul li a {
+	font-family: "Courier Prime", monospace;
+	text-decoration: none;
+	color: #B7C9C7;
+}
+
+.toggle {
+	display: none;
+}
+
+/* ----------- タイトル ----------- */
+.title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 10rem;
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1;
+    margin-top: 70px;
+	color: #E0562A;
+	text-shadow: 1.5px 1.5px 0px #473B3B;
+}
+
+/* ----------- 内容 ----------- */
+/*.picture {
+	margin-top: 50px;
+	width: 20%;
+	border: 10px solid #EFEDDF; 
+}*/
+
+.name {
+	margin-top: 40px;
+	font-size: 4rem;
+	line-height: 1.5;
+	font-family: "游明朝", "Yu Mincho", serif;
+}
+
+.usi-box {
+    position: relative;
+    display: inline-block;
+}
+
+.usi {
+    margin-top: 70px;
+}
+
+.hukidashi {
+    position: absolute;
+    top: 40%;
+    left: 120%;
+    width: 180px;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: 0.4s ease;
+}
+
+.usi-box:hover .hukidashi {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ----------- 各項目 ----------- */
+.midashi {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3rem;
+    font-weight: 700;
+	color: #E0562A;
+	margin: 60px 0 20px;
+}
+
+p {
+	font-size: 1.5rem;
+	line-height: 1.5;
+}
+
+dl {
+    display: flex;
+	flex-wrap: wrap;
+	width: 450px;    
+    margin: 0 auto; 
+    text-align: left;
+}
+
+dl dt {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.8rem;
+	font-weight: 500;
+	width: 25%;      
+}
+
+dl dd {
+	font-size: 1.5rem;
+	line-height: 1.5;
+	width: 75%;      /* 右側の幅（dtと合わせて100%にする） */
+    margin-bottom: 10px; 
+}
+
+.interests {
+	font-size: 1.5rem;
+	line-height: 1.5;
+	margin-bottom: 150px;
+}
+
+/* -----------top・footer----------- */
+
+.top {
+	position: fixed;
+    right: 30px;
+    bottom: 30px;
+    z-index: 100;
+	transition: transform 1s ease;
+}
+
+.top:hover {
+    transform: rotate(360deg);
+}
+
+footer {
+    background-color: #473B3B;
+    padding: 40px 0 20px ;	
+    margin-bottom: 0;
+}
+
+footer .logo {
+    font-family: "Libre Caslon Text", serif;
+    font-size: 3.5rem;
+    color: #E0562A;
+    margin: 10px 0 60px;
+}
+
+footer .logo a {
+    text-decoration: none;
+}
+
+footer nav ul {
+	font-family: "Courier Prime", monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+footer nav ul li {
+	margin: 0 50px;
+	font-size: 2rem;
+	margin-bottom: 40px;
+}
+
+footer nav ul li a {
+    text-decoration: none;
+    color: #B7C9C7;
+}
+
+footer small {
+    display: block;
+    color: #E0562A;
+    font-size: 1.2rem;
+    margin-top: 30px;
+	margin-bottom: 0;
+}
+
+/* ----------- 装飾 ----------- */
+.page-decoration {
+	position: relative;
+	padding-top: 120px;
+}
+
+.hana {
+	position: absolute;
+	bottom: 0;
+	left: 140px;
+}
+
+.tanuki {
+	position: absolute;
+	bottom: 0;
+	right: 140px;
+}
+
+/* ----------- 切り替えアニメーション ----------- */
+
+@keyframes fadeInSimple {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ページ内の要素を同時にふわっと表示 */
+header nav,
+.category,
+.work-title,
+.main-image,
+.thumbnails,
+dt,
+dd,
+.top,
+.page-decoration img {
+    animation: fadeInSimple 0.8s ease-out both;
+}
+
+/* 動きを抑える設定 */
+@media (prefers-reduced-motion: reduce) {
+    header nav,
+    .category,
+    .work-title,
+    .gallery,
+    .thumbnails,
+    dt,
+    dd,
+    .top,
+    .page-decoration img {
+        animation: none;
+        opacity: 1;
+    }
+}
+
+/* ----------- レスポンシブ対応 ----------- */
+@media screen and (max-width: 768px) {
+	html,
+	body {
+		max-width: 100%;
+		overflow-x: clip;
+	}
+
+	#wrapper {
+		max-width: 100%;
+		overflow-x: clip;
+	}
+
+	/* ヘッダー（左：Y.Archive / 右：2本線ボタン） */
+	header nav {
+		position: relative;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		height: 60px;
+		padding: 0 18px;
+		box-sizing: border-box;
+		font-size: 1.4rem;
+		z-index: 100;
+	}
+
+	header nav .site-logo {
+		position: static;
+		transform: none;
+		margin: 0;
+		font-size: 2.2rem;
+		line-height: 1;
+	}
+
+	.toggle {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		gap: 7px;
+		width: 40px;
+		height: 40px;
+		padding: 0;
+		background: none;
+		border: none;
+		cursor: pointer;
+		z-index: 200;
+	}
+
+	.toggle span {
+		display: block;
+		width: 26px;
+		height: 2px;
+		background-color: #EFEDDF;
+		transition: transform 0.3s ease, opacity 0.3s ease;
+	}
+
+	.toggle.active span:nth-child(1) {
+		transform: translateY(4.5px) rotate(45deg);
+	}
+
+	.toggle.active span:nth-child(2) {
+		transform: translateY(-4.5px) rotate(-45deg);
+	}
+
+	header nav .rpMenu {
+		display: none;
+		position: fixed;
+		top: 60px;
+		left: 0;
+		width: 100%;
+		height: auto;
+		bottom: auto;
+		background-color: #473B3B;
+		border-top: 1px solid rgba(239, 237, 223, 0.2);
+		padding: 24px 0 32px;
+		box-sizing: border-box;
+		z-index: 150;
+	}
+
+	header nav .rpMenu.active {
+		display: block;
+	}
+
+	header nav .rpMenu ul {
+		flex-direction: column;
+		align-items: center;
+		gap: 18px;
+		height: auto;
+	}
+
+	header nav .rpMenu ul li,
+	header nav .rpMenu ul li:first-child {
+		margin: 0;
+	}
+
+	header nav .rpMenu ul li a {
+		font-family: "Courier Prime", monospace;
+		font-size: 1.8rem;
+		color: #B7C9C7;
+	}
+
+	/* タイトル・プロフィール画像・名前 */
+	.title {
+		font-size: 5rem;
+		margin-top: 36px;
+		padding: 0 12px;
+		box-sizing: border-box;
+	}
+
+	.picture {
+		width: 55%;
+		margin-top: 32px;
+		border-width: 6px;
+		box-sizing: border-box;
+	}
+
+	.name {
+		font-size: 2rem;
+		margin-top: 20px;
+	}
+
+	/* 牛＆吹き出し */
+	.usi {
+		margin-top: 36px;
+		width: 72px;
+		height: auto;
+	}
+
+	.hukidashi {
+		top: 35%;
+		left: 120%;
+		width: 120px;
+	}
+
+	/* 見出し・文章・スキル */
+	.midashi {
+		font-size: 2.4rem;
+		margin: 44px 0 16px;
+	}
+
+	p {
+		font-size: 1.4rem;
+		line-height: 1.7;
+		padding: 0 18px;
+		box-sizing: border-box;
+	}
+
+	dl {
+		width: 90%;
+		max-width: 450px;
+	}
+
+	dl dt {
+		font-size: 1.6rem;
+		width: 30%;
+	}
+
+	dl dd {
+		font-size: 1.4rem;
+		line-height: 1.6;
+		width: 70%;
+	}
+
+	.interests {
+		margin-bottom: 90px;
+	}
+
+	/* 装飾 */
+	.page-decoration {
+		padding-top: 70px;
+	}
+
+	.hana {
+		left: 16px;
+		width: 85px;
+		height: auto;
+	}
+
+	.tanuki {
+		right: 16px;
+		width: 85px;
+		height: auto;
+	}
+
+	/* TOPボタン */
+	.top {
+		right: 16px;
+		bottom: 16px;
+	}
+
+	.top img {
+		width: 42px;
+		height: auto;
+	}
+
+	/* フッター */
+	footer .logo {
+		font-size: 2.6rem;
+		margin-bottom: 28px;
+	}
+
+	footer nav ul {
+		flex-wrap: wrap;
+		gap: 10px 20px;
+		padding: 0 16px;
+	}
+
+	footer nav ul li {
+		margin: 0;
+		font-size: 1.5rem;
+		margin-bottom: 0;
+	}
+	
+	.profile-text {
+		text-align: justify;
+		max-width: 90%;
+		margin: 0 auto;
+		padding: 0;
+		box-sizing: border-box;
+	}
+
+	.profile-text br {
+		display: none;
+	}
+}
+}
