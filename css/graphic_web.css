@@ -509,6 +509,7 @@ h2,
 		margin: 70px 0 28px;
 		padding: 20px 12px 0;
 		font-size: 2rem;
+		line-height:  normal;
 	}
 
 	.works-list {
@@ -533,6 +534,7 @@ h2,
 		margin-bottom: 0;
 		text-align: center;
 		word-break: break-word;
+		line-height:  normal;
 	}
 
 	.neko-hana-box {
@@ -560,18 +562,21 @@ h2,
 		height: auto;
 	}
 
-	/* トップへ戻るボタン */
+
+/* トップへ戻るボタン */
 	.top {
 		right: 16px;
 		bottom: 16px;
+		-webkit-tap-highlight-color: transparent;
 	}
 
 	.top img {
 		width: 52px;
 		height: auto;
+		-webkit-tap-highlight-color: transparent;
 	}
 
-	/* フッター */
+/* フッター */
 	footer .logo {
 		font-size: 2.6rem;
 		margin-bottom: 28px;
