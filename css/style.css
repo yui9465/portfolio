@@ -514,7 +514,7 @@ header nav .rpMenu.active {
 		padding: 0 12px;
 		box-sizing: border-box;
 		word-break: break-word;
-		text-shadow: 0.5px 0.5px 0px #473B3B;
+		text-shadow: 1px 1px 0px #473B3B;
 	}
 
 	.sub-title {
