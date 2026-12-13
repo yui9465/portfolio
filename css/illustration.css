@@ -419,6 +419,7 @@ h2,
 		padding: 0 12px;
 		box-sizing: border-box;
 		word-break: break-word;
+		text-shadow: 1px 1px 0px #473B3B;
 	}
 
 	.description {
