@@ -515,7 +515,7 @@ h2,
 	.works-list {
 		grid-template-columns: minmax(0, 1fr);
 		width: 100%;
-		max-width: 280px;
+		max-width: 260px;
 		margin: 50px auto;
 		padding: 0 16px;
 		box-sizing: border-box;
@@ -526,7 +526,7 @@ h2,
 
 	.works a {
 		display: block;
-		font-size: 1.5rem;
+		font-size: 1.4rem;
 	}
 
 	.works p {
